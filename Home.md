@@ -1,6 +1,4 @@
-Welcome to the test wiki!
-
-
+[GitHub の Markdown (GFM) でPlantUMLを表示するChrome拡張](https://dev.classmethod.jp/articles/chrome-extension-plantuml-in-github-markdown/)
 
 ```uml
 @startuml
