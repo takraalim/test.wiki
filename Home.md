@@ -15,7 +15,7 @@ hide empty description
 [*] --> Home
 Home --> [*]
 Home : this is a string
-State1 : this is another string
+Home : this is another string
 
 State1 -> State2
 State2 --> [*]
