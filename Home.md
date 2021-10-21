@@ -17,7 +17,7 @@ hide empty description
 アリーナTOP : this is a string
 アリーナTOP : this is another string
 
-State1 -> State2
+アリーナTOP -> マッチング結果
 State2 --> [*]
 @enduml
 ```
