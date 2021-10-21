@@ -9,17 +9,3 @@ Alice -> Bob: Another authentication Request
 Alice <-- Bob: another authentication Response
 @enduml
 ```
-```
-@startuml
-hide empty description
-[*] --> ホーム画面
-ホーム画面 --> アリーナTOP
-アリーナTOP : this is a string
-アリーナTOP : this is another string
-
-アリーナTOP -> マッチング結果
-アリーナTOP --> パーティ編成
-アリーナTOP --> ランキング
-マッチング結果 --> [*]
-@enduml
-```
