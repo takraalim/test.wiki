@@ -14,12 +14,12 @@ Alice <-- Bob: another authentication Response
 hide empty description
 [*] --> ホーム画面
 ホーム画面 --> アリーナTOP
-ホーム画面 --> パーティ編成
-ホーム画面 --> ランキング
 アリーナTOP : this is a string
 アリーナTOP : this is another string
 
 アリーナTOP -> マッチング結果
+アリーナTOP --> パーティ編成
+アリーナTOP --> ランキング
 マッチング結果 --> [*]
 @enduml
 ```
