@@ -12,10 +12,10 @@ Alice <-- Bob: another authentication Response
 ```
 @startuml
 hide empty description
-[*] --> Home
-Home --> [*]
-Home : this is a string
-Home : this is another string
+[*] --> ホーム画面
+Home --> アリーナTOP
+アリーナTOP : this is a string
+アリーナTOP : this is another string
 
 State1 -> State2
 State2 --> [*]
