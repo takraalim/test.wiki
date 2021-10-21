@@ -12,9 +12,9 @@ Alice <-- Bob: another authentication Response
 ```
 @startuml
 hide empty description
-[*] --> State1
-State1 --> [*]
-State1 : this is a string
+[*] --> Home
+Home --> [*]
+Home : this is a string
 State1 : this is another string
 
 State1 -> State2
