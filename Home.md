@@ -13,7 +13,7 @@ Alice <-- Bob: another authentication Response
 @startuml
 hide empty description
 [*] --> ホーム画面
-Home --> アリーナTOP
+ホーム画面 --> アリーナTOP
 アリーナTOP : this is a string
 アリーナTOP : this is another string
 
