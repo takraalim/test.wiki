@@ -18,6 +18,6 @@ hide empty description
 アリーナTOP : this is another string
 
 アリーナTOP -> マッチング結果
-State2 --> [*]
+マッチング結果 --> [*]
 @enduml
 ```
