@@ -22,6 +22,8 @@ map wiki {
 package BFXX_Server_Wiki {
 map master {
 }
+map fixture/xxx {
+}
 }
 package ローカル {
 map 作業フォルダ {
