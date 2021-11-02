@@ -27,5 +27,6 @@ package ローカル {
 map 作業フォルダ {
 }
 }
+wiki --> 作業フォルダ
 @enduml
 ```
