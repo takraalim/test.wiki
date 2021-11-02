@@ -23,5 +23,9 @@ package BFXX_Server_Wiki {
 map master {
 }
 }
+package ローカル {
+map master {
+}
+}
 @enduml
 ```
