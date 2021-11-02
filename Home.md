@@ -39,6 +39,6 @@ wiki --> 作業フォルダ: ① clone
 PR用ブランチ -> プルリクエスト: ③ push、プルリク作成
 プルリクエスト -> master: ④ マージ
 master -> 作業フォルダ: ⑤ pull
-作業フォルダ -> wiki: ⑥ push
+作業フォルダ --> wiki: ⑥ push
 @enduml
 ```
