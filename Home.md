@@ -34,11 +34,11 @@ branch => fixture/xxxx
 }
 
 }
-wiki <--> 作業フォルダ: ① clone
+wiki --> 作業フォルダ: ① clone
 作業フォルダ -> PR用ブランチ: ② ブランチ作成
 PR用ブランチ -> プルリクエスト: ③ push、プルリク作成
 プルリクエスト -> master: ④ マージ
 master -> 作業フォルダ: ⑤ pull
-: ⑥ push
+作業フォルダ -> wiki: ⑥ push
 @enduml
 ```
