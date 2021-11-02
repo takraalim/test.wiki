@@ -25,8 +25,14 @@ map master {
 }
 package ローカル {
 map 作業フォルダ {
+branch => master
 }
+map PR用ブランチ {
+branch => fixture/xxxx
 }
-wiki --> 作業フォルダ:①clone
+
+}
+wiki --> 作業フォルダ: ① clone
+作業フォルダ -> PR用ブランチ: ① clone
 @enduml
 ```
