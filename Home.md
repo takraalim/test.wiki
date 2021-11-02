@@ -22,7 +22,7 @@ map wiki {
 package BFXX_Server_Wiki {
 map master {
 }
-map fixture/xxx {
+map プルリクエスト {
 }
 }
 package ローカル {
@@ -36,5 +36,7 @@ branch => fixture/xxxx
 }
 wiki --> 作業フォルダ: ① clone
 作業フォルダ -> PR用ブランチ: ② ブランチ作成
+PR用ブランチ -> プルリクエスト: ③ プッシュ、プルリク作成
+
 @enduml
 ```
