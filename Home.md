@@ -20,9 +20,7 @@ map wiki {
 }
 @enduml
 package BFXX_Server_Wiki {
-map ソース {
-}
-map wiki {
+map master {
 }
 }
 @enduml
