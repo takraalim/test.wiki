@@ -12,5 +12,7 @@ Alice <-- Bob: another authentication Response
 
 ```
 @startuml
+map aaa {
+}
 @enduml
 ```
