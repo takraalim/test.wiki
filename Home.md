@@ -12,7 +12,11 @@ Alice <-- Bob: another authentication Response
 
 ```
 @startuml
-map aaa {
+package BFXX_Server {
+map ソース {
+}
+map wiki {
+}
 }
 @enduml
 ```
