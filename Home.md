@@ -33,6 +33,6 @@ branch => fixture/xxxx
 
 }
 wiki --> 作業フォルダ: ① clone
-作業フォルダ -> PR用ブランチ: ① clone
+作業フォルダ -> PR用ブランチ: ② ブランチ作成
 @enduml
 ```
