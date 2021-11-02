@@ -24,7 +24,7 @@ map master {
 }
 }
 package ローカル {
-map master {
+map 作業フォルダ {
 }
 }
 @enduml
