@@ -3,7 +3,7 @@
 ユーザー -> UserController: detail()
 Activate UserController
 
-UserController --> UserController: Authentication Response
+UserController --> UserController: getViewItem()
 
 ユーザー -> UserController: Another authentication Request
 ユーザー <-- UserController: another authentication Response
