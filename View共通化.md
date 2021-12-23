@@ -10,5 +10,6 @@ userDataType に入っているとincludeになる
 userDataListにデータが入るコレクションでxxxxDataクラスになる
 end note
 |||
+deactivate UserController
 @enduml
 ```
