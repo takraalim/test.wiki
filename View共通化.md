@@ -5,10 +5,8 @@ Laravel -> UserController: detail()
 Activate UserController
 
 UserController --> UserController: getViewItem()
-note right
-a note
-can also be defined
-on several lines
+userDataType に入っているとincludeになる
+userDataListにデータが入るコレクションでxxxxDataクラスになる
 end note
 |||
 @enduml
