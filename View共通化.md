@@ -1,6 +1,6 @@
 ```uml
 @startuml
-ユーザー -> Laravel: detail()
+ユーザー -> Laravel: admin/user/detail
 Laravel -> UserController: detail()
 Activate UserController
 
