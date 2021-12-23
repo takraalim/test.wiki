@@ -4,8 +4,6 @@
 Activate UserController
 
 UserController --> UserController: getViewItem()
-
-ユーザー -> UserController: Another authentication Request
-ユーザー <-- UserController: another authentication Response
+|||
 @enduml
 ```
