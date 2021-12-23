@@ -1,7 +1,7 @@
 ```uml
 @startuml
 ユーザー -> UserController: detail()
-Active UserController
+Activate UserController
 UserController --> ユーザー: Authentication Response
 
 ユーザー -> UserController: Another authentication Request
