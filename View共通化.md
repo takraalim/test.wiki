@@ -1,6 +1,7 @@
 ```uml
 @startuml
-ユーザー -> UserController: detail()
+ユーザー -> Laravel: detail()
+Laravel -> UserController: detail()
 Activate UserController
 
 UserController --> UserController: getViewItem()
