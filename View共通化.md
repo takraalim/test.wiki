@@ -1,6 +1,6 @@
 ```uml
 @startuml
-Alice -> Bob: Authentication Request
+Alice -> UserController: Authentication Request
 UserController --> Alice: Authentication Response
 
 Alice -> UserController: Another authentication Request
