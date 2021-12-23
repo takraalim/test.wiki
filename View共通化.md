@@ -1,9 +1,9 @@
 ```uml
 @startuml
-Alice -> UserController: Authentication Request
-UserController --> Alice: Authentication Response
+ユーザー -> UserController: Authentication Request
+UserController --> ユーザー: Authentication Response
 
-Alice -> UserController: Another authentication Request
-Alice <-- UserController: another authentication Response
+ユーザー -> UserController: Another authentication Request
+ユーザー <-- UserController: another authentication Response
 @enduml
 ```
