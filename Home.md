@@ -42,3 +42,4 @@ master -> 作業フォルダ: ⑤ pull
 作業フォルダ -up-> wiki: ⑥ push
 @enduml
 ```
+[View共通化](View共通化)
