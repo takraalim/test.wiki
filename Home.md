@@ -43,3 +43,4 @@ master -> 作業フォルダ: ⑤ pull
 @enduml
 ```
 [View共通化](View共通化)
+[艦これ](艦これ)
